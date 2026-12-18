@@ -7,19 +7,19 @@ a{color:#0d6f8f}
 header.top{position:sticky;top:0;z-index:5;background:rgba(11,37,69,.96);backdrop-filter:blur(6px)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:14px}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:-.5px}
-.brand b{font-weight:800}.brand img{width:34px;height:34px;border-radius:8px}.brand span{color:var(--sun)}
+.brand b{font-weight:800}.brand img{height:28px;width:auto;display:block}.brand span{color:var(--sun)}
 nav.main{display:flex;gap:18px;align-items:center}
 nav.main a{color:#dbeef6;text-decoration:none;font-weight:600;font-size:.95rem}
 nav.main a:hover,nav.main a[aria-current]{color:#fff}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:1rem;border:0;cursor:pointer}
-.btn.y{background:var(--sun);color:var(--navy)}.btn.o{border:2px solid rgba(255,255,255,.6);color:#fff}.btn.n{background:var(--navy);color:#fff}
+.btn.y{background:var(--sun);color:var(--navy)}.btn.o{border:2px solid var(--navy);color:var(--navy)}.hero-bar .btn.o,.band .btn.o,.page-head .btn.o{border-color:rgba(255,255,255,.6);color:#fff}.btn.n{background:var(--navy);color:#fff}
 .btn.sm{padding:8px 16px;font-size:.9rem}
 .hero{position:relative;background:#0b2545 url(/img/hero.jpg) center/cover no-repeat;aspect-ratio:8/3;min-height:300px}
 .hero-bar{background:linear-gradient(180deg,#0b2545,#10325a);color:#fff;padding:30px 0 40px}
 .hero-bar h1{font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.08;margin:0 0 12px;letter-spacing:-1px}
 .hero-bar p{font-size:1.15rem;color:#d8ecf5;max-width:720px;margin:0 0 22px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.soon{font-size:.85rem;color:#b9d6e6}
+.soon{font-size:.85rem;color:#4b6680}.hero-bar .soon,.band .soon,.page-head .soon{color:#b9d6e6}
 section{padding:56px 0}
 h2{font-family:'Bricolage Grotesque',Inter,sans-serif;font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 10px;letter-spacing:-.5px}
 .lead{font-size:1.1rem;color:#33506b;max-width:760px;margin:0 0 26px}
